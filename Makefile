@@ -1,5 +1,5 @@
 PACKAGE_NAME := github.com/forklift-run/forklift
-GOLANG_CROSS_VERSION ?= v1.25.3-v2.12.5@sha256:f8588a041182d81448ed655697dcdd31ac2b52abd9112a70ac37fa9a3067f0ab
+GOLANG_CROSS_VERSION ?= v1.27.3-5-v2.20.4@sha256:f287f86c413f2cd3cb8ecc6dbb0d942ce55f2da4b34f6322f75fe62e32be1c5b
 
 .DEFAULT_GOAL := dev
 
